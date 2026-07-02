@@ -1,0 +1,17 @@
+# Email IMAP Configuration
+[EMAIL]
+imap_host = imap.gmail.com
+imap_port = 993
+use_ssl = true
+email_address = your_email@gmail.com
+app_password = your_app_password_here
+
+[OPTIONS]
+mailbox = INBOX
+fetch_limit = 5
+
+# Example for other providers:
+# [EMAIL]
+# imap_host = outlook.office365.com
+# email_address = your_email@outlook.com
+# app_password = your_password_or_app_password
